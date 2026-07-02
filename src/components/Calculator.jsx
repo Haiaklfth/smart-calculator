@@ -1,38 +1,38 @@
-function kalculator() {
-    return (
-        <section>
-            <h2>Basic Calculator</h2>
+import "../styles/calculator.css";
 
-        <label>Aangka Pertama</label>
-        <br />
-        <input type="number" />
+function Calculator() {
+  return (
+    <section className="calculator">
+      <h2>Basic Calculator</h2>
 
-        <br />
-        <br />
+      <label htmlFor="number1">Angka Pertama</label>
+      <input
+        id="number1"
+        type="number"
+        placeholder="Masukkan angka pertama"
+      />
 
-        <label>Angka Kedua</label>
-        <br />
-        <input type="number" />
+      <label htmlFor="number2">Angka Kedua</label>
+      <input
+        id="number2"
+        type="number"
+        placeholder="Masukkan angka kedua"
+      />
 
-        <br />
-        <br />
-
+      <div className="button-group">
         <button>+</button>
         <button>-</button>
         <button>x</button>
         <button>÷</button>
+      </div>
 
-        <br />
-        <br />
+      <button className="calculate-btn">
+        Hitung
+      </button>
 
-        <button>Hitung</button>
-
-        <h3>Hasil :</h3>
-        </section>
-    );
+      <h3>Hasil : </h3>
+    </section>
+  );
 }
 
-export default kalculator;
-
-
-    
+export default Calculator;
