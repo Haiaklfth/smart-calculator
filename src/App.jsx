@@ -1,10 +1,17 @@
 import "./App.css";
+import Header from "./components/Header";
+import Calculator from "./components/Calculator";
+import Graph from "./components/Graph";
+import Footer from "./components/Footer";
 
 function App() {
   return (
-    <div>
-      <h1>Smart Calculator</h1>
-    </div>
+    <>
+      <Header />
+      <Calculator />
+      <Graph />
+      <Footer />
+    </> 
   );
 }
 
