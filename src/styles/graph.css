@@ -4,75 +4,94 @@
 
   border-radius: 15px;
 
-  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 
   margin-bottom: 30px;
 }
 
-.graph h2{
-  margin-bottom:20px;
+.graph h2 {
+  margin-bottom: 20px;
 }
 
-.graph label{
-  display:block;
+.graph label {
+  display: block;
 
-  margin-bottom:10px;
+  margin-bottom: 10px;
 
-  font-weight:bold;
+  font-weight: bold;
 }
 
-.graph input{
-  width:100%;
+.graph input {
+  width: 100%;
 
-  padding:12px;
+  padding: 12px;
 
-  border:1px solid #ccc;
+  border: 1px solid #ccc;
 
-  border-radius:8px;
+  border-radius: 8px;
 
-  font-size:16px;
+  font-size: 16px;
 }
 
-.graph-btn{
+.graph-btn {
+  width: 100%;
 
-  width:100%;
+  margin-top: 20px;
 
-  margin-top:20px;
+  padding: 14px;
 
-  padding:14px;
+  background: #2563eb;
 
-  background:#2563eb;
+  color: white;
 
-  color:white;
+  border: none;
 
-  border:none;
+  border-radius: 8px;
 
-  border-radius:8px;
+  cursor: pointer;
 
-  cursor:pointer;
-
-  font-size:16px;
+  font-size: 16px;
 }
 
-.graph-btn:hover{
-  background:#1d4ed8;
+.graph-btn:hover {
+  background: #1d4ed8;
 }
 
-.graph-area{
+.graph-area {
+  margin-top: 25px;
 
-  margin-top:25px;
+  height: 300px;
 
-  height:300px;
+  border: 2px dashed #ccc;
 
-  border:2px dashed #ccc;
+  border-radius: 10px;
 
-  border-radius:10px;
+  display: flex;
 
-  display:flex;
+  justify-content: center;
 
-  justify-content:center;
+  align-items: center;
 
-  align-items:center;
+  color: #888;
+}
 
-  color:#888;
+.graph-chart {
+  height: 360px;
+}
+
+.graph-summary {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.graph-summary p {
+  margin: 0;
+  color: #475569;
+}
+
+.graph-summary strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 1rem;
 }

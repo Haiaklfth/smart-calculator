@@ -66,10 +66,30 @@ function Calculator() {
       />
 
       <div className="button-group">
-        <button onClick={() => setOperation("+")}>+</button>
-        <button onClick={() => setOperation("-")}>-</button>
-        <button onClick={() => setOperation("x")}>×</button>
-        <button onClick={() => setOperation("÷")}>÷</button>
+        <button
+          className={operation === "+" ? "active" : ""}
+          onClick={() => setOperation("+")}
+        >
+          +
+        </button>
+        <button
+          className={operation === "-" ? "active" : ""}
+          onClick={() => setOperation("-")}
+        >
+          -
+        </button>
+        <button
+          className={operation === "x" ? "active" : ""}
+          onClick={() => setOperation("x")}
+        >
+          ×
+        </button>
+        <button
+          className={operation === "÷" ? "active" : ""}
+          onClick={() => setOperation("÷")}
+        >
+          ÷
+        </button>
       </div>
 
       <button

@@ -1,11 +1,9 @@
-import "../styles/Footer.css";
-
 function Footer() {
-    return (
-        <footer className="footer">
-            Â© 2026 Smart Calculator. All rights reserved.
-        </footer>
-    );
+  return (
+    <footer className="footer">
+      © 2026 Smart Linear Optimizer. Designed for modern LP dashboards.
+    </footer>
+  );
 }
 
 export default Footer;

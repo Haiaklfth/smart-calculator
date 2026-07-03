@@ -1,11 +1,12 @@
-import "../styles/header.css";
 function Header() {
-    return (
-        <header className="header">
-            <h1 className="title">Smart Calculator</h1>
-            <p className="subtitle">Kalkulator Matematika dengan Visualisasi Grafik</p>
-        </header>
-    );
+  return (
+    <header className="dashboard-header">
+      <div className="title-group">
+        <p className="badge">Program Linear</p>
+        <h1 className="title">Smart Linear Optimizer</h1>
+      </div>
+    </header>
+  );
 }
 
 export default Header;
