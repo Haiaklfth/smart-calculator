@@ -1,0 +1,78 @@
+.graph {
+  background: white;
+  padding: 30px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+
+  margin-bottom: 30px;
+}
+
+.graph h2{
+  margin-bottom:20px;
+}
+
+.graph label{
+  display:block;
+
+  margin-bottom:10px;
+
+  font-weight:bold;
+}
+
+.graph input{
+  width:100%;
+
+  padding:12px;
+
+  border:1px solid #ccc;
+
+  border-radius:8px;
+
+  font-size:16px;
+}
+
+.graph-btn{
+
+  width:100%;
+
+  margin-top:20px;
+
+  padding:14px;
+
+  background:#2563eb;
+
+  color:white;
+
+  border:none;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+  font-size:16px;
+}
+
+.graph-btn:hover{
+  background:#1d4ed8;
+}
+
+.graph-area{
+
+  margin-top:25px;
+
+  height:300px;
+
+  border:2px dashed #ccc;
+
+  border-radius:10px;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  color:#888;
+}

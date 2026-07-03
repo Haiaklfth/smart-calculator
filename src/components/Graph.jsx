@@ -1,24 +1,28 @@
-function graph() {
+import "../styles/graph.css";
+
+function Graph() {
   return (
-    <section>
+    <section className="graph">
       <h2>Graph</h2>
 
-      <label htmlFor="equation">Masukan Persamaan</label>
+      <label htmlFor="equation">Masukkan Persamaan</label>
 
-      <br />
-      <br />
+      <input
+        id="equation"
+        name="equation"
+        type="text"
+        placeholder="Contoh: x² + 2x + 1"
+      />
 
-      <input id="equation" type="text" placeholder="Contoh: x^2 + 2x + 1" />
+      <button className="graph-btn">
+        Tampilkan Grafik
+      </button>
 
-      <br />
-      <br />
-      <button>Tampilkan Grafik</button>
-
-      <br />
-      <br />
-      <p>Grafik akan muncul di sini.</p>
+      <div className="graph-area">
+        Grafik akan muncul di sini.
+      </div>
     </section>
   );
 }
 
-export default graph;
+export default Graph;

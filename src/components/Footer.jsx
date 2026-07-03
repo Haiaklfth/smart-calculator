@@ -1,10 +1,11 @@
-function footer() {
+import "../styles/Footer.css";
+
+function Footer() {
     return (
-        <footer>
-            <hr />
-            <p>© 2026 Smart Calculator. All rights reserved.</p>
+        <footer className="footer">
+            © 2026 Smart Calculator. All rights reserved.
         </footer>
     );
 }
 
-export default footer;
+export default Footer;
